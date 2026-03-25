@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exhibit - Incredible India Fair 2026</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Unified Solid Navigation -->
+    <header class="navbar">
+        <ul class="nav-links left-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="visit.html">Plan Visit</a></li>
+        </ul>
+        <div class="logo">INCREDIBLE INDIA FAIR</div>
+        <ul class="nav-links right-links">
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="exhibit.html">Exhibit</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero fade-up" style="background-image: url('https://images.unsplash.com/photo-1596464716127-f2a829845962?q=80&w=1500&auto=format&fit=crop');">
+            <div class="hero-overlay"></div>
+            <div class="hero-overlay content-layer" style="max-width: 800px; margin: 0 auto;">
+                <h1 class="hero-title" style="font-size: clamp(2.5rem, 5vw, 4.5rem);">Exhibit at Incredible India Fair 2026</h1>
+                <p class="hero-subtitle mb-sm">Join a curated platform bringing India’s finest art, craft, design, and cultural experiences to a European audience. Present your brand in a setting designed to inspire and engage.</p>
+                <a href="#exhibitor-form" class="btn btn-solid mt-4">Request Information</a>
+            </div>
+        </section>
+
+        <!-- Value Proposition (Zig-Zag) -->
+        <section class="zigzag-section fade-up">
+            <div class="zigzag-row">
+                <div class="zg-text">
+                    <h2 class="section-title">Connect with Europe</h2>
+                    <p class="section-body">Connect directly with European consumers, curators, and buyers in an immersive cultural environment.</p>
+                </div>
+                <div class="zg-image arch-mask-left" style="background-image: url('https://images.unsplash.com/photo-1574634534894-8bfd00f6ed89?q=80&w=1000&auto=format&fit=crop');"></div>
+            </div>
+            <div class="zigzag-row reverse fade-up">
+                <div class="zg-text">
+                    <h2 class="section-title">Design-led showcase</h2>
+                    <p class="section-body">Showcase your brand in a curated, minimal environment. We prioritize authentic aesthetics.</p>
+                </div>
+                <div class="zg-image arch-mask-right" style="background-image: url('https://images.unsplash.com/photo-1584877983696-6e8aa31d33d9?q=80&w=1000&auto=format&fit=crop');"></div>
+            </div>
+            <div class="zigzag-row fade-up">
+                <div class="zg-text">
+                    <h2 class="section-title">Gain valued exposure</h2>
+                    <p class="section-body">Gain visibility among a high-value audience who prioritize sustainable, handcrafted lifestyle objects.</p>
+                </div>
+                <div class="zg-image arch-mask-left" style="background-image: url('https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d?q=80&w=1000&auto=format&fit=crop');"></div>
+            </div>
+        </section>
+
+        <!-- Audience Demographics -->
+        <section class="centered-text-section fade-up" style="background:var(--clr-terracotta); color:var(--clr-linen);">
+            <h2 class="section-title" style="color:var(--clr-linen);">Who Should Exhibit</h2>
+            <p class="section-body" style="margin: 0 auto;">We welcome artisans, designers, and brands working across craft, lifestyle, and cultural experiences.<br><br>Ideal exhibitors: Handloom and textile brands, home décor and lifestyle brands, fashion and jewelry designers, wellness and sustainable concepts.</p>
+        </section>
+
+        <!-- Support System -->
+        <section class="staggered-grid-section fade-up" style="padding-top: var(--gap-xl);">
+            <div class="grid-header text-center" style="text-align: center; margin-bottom: 3rem;">
+                <h2 class="section-title" style="font-size: 2rem;">A Curated Platform, Not a Trade Show</h2>
+                <p class="section-body" style="margin: 0 auto; max-width: 500px;">Products are presented through storytelling and interaction. Connect deeply with your audience.</p>
+            </div>
+            
+            <div class="staggered-grid" style="grid-template-columns: repeat(3, 1fr); transform: none; margin-top:0;">
+                <div class="grid-card">
+                    <div class="card-image soft-mask" style="height: 300px; background-color:#EAE0D3; background-image:none;">
+                       <h3 style="padding:40% 10%; text-align:center;">Support for you</h3>
+                    </div>
+                </div>
+                <div class="grid-card">
+                    <div class="card-image soft-mask" style="height: 300px; background-color:#EAE0D3; background-image:none;">
+                        <h3 style="padding:40% 10%; text-align:center;">On-ground help</h3>
+                    </div>
+                </div>
+                <div class="grid-card">
+                    <div class="card-image soft-mask" style="height: 300px; background-color:#EAE0D3; background-image:none;">
+                         <h3 style="padding:40% 10%; text-align:center;">Resource Partner</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exhibitor Form -->
+        <section id="exhibitor-form" class="contact-section fade-up">
+            <div class="contact-wrapper">
+                <h2 class="section-title">Request Exhibitor Info</h2>
+                <p class="section-body">Tell us about your brand and we'll share participation details.</p>
+                
+                <form class="editorial-form">
+                    <div class="input-group">
+                        <label for="brand">Brand Name</label>
+                        <input type="text" id="brand" placeholder="House of Textiles">
+                    </div>
+                    <div class="input-group">
+                        <label for="name">Contact Name</label>
+                        <input type="text" id="name" placeholder="Full Name">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="email@address.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="message">About Your Collection</label>
+                        <textarea id="message" rows="3" placeholder="Tell us what makes your craft unique..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-solid submit-btn">Submit Inquiry</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Closing -->
+        <section class="centered-text-section fade-up" style="border-bottom: 1px solid rgba(0,0,0,0.1);">
+            <h2 class="section-title mb-sm">Be Part of Something Meaningful</h2>
+            <p class="section-body mb-sm">Join us in bringing India's creativity to a global audience.</p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col brand">
+                 <a href="index.html" class="logo" style="color:var(--clr-linen);">INCREDIBLE INDIA FAIR</a>
+            </div>
+            <div class="footer-col">
+                <h4>CONTACT</h4>
+                <p>Incredible India Fair 2026</p>
+                <p>Amsterdam, The Netherlands</p>
+                <a href="mailto:info@incredibleindiafair.com">info@incredibleindiafair.com</a>
+            </div>
+            <div class="footer-col">
+                <h4>EXPLORE</h4>
+                <a href="about.html">About</a>
+                <a href="exhibit.html">Exhibit</a>
+                <a href="visit.html">Visit</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>FOLLOW</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+            <div class="footer-col">
+                <h4>PARTNERS</h4>
+                <p>In collaboration with</p>
+                <p>Ministry of Textiles, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Incredible India Fair. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
